@@ -20,8 +20,8 @@ SET NAMES utf8mb4;
 --    on Institution.categoryId requires them to exist first). Remap if you'd
 --    rather fold these into an existing category.
 INSERT INTO `Category` (`id`,`name`) VALUES
-  ('medical_centers', 'Medical & Diagnostic Centers (ДКЦ/МЦ)'),
-  ('emergency_care',  'Emergency Medical Care (ЦСМП)')
+  ('medical_centers', 'Мдеицински и Диагностично-консултативен център (МЦ/ДКЦ)'),
+  ('emergency_care',  'Център за спешна медицинска помощ (ЦСМП)')
 ON DUPLICATE KEY UPDATE `name` = VALUES(`name`);
 
 -- 2) Hospitals (болници) — Сливен област  (categoryId = hospitals)
@@ -36,7 +36,7 @@ INSERT INTO `Institution` (`id`,`categoryId`,`name`,`email`,`active`,`createdAt`
   (UUID(),'medical_centers','МЦ „Д-р Георги Вълкович Миркович“ – Сливен','mbal.sl@iradeum.com',1,NOW(),NOW()),  -- shared email with МБАЛ „Д-р Иван Селимински“
   (UUID(),'medical_centers','МЦ „Кардиомед“ – Сливен','cardiomed_2020@abv.bg',1,NOW(),NOW());
 
--- 4) Emergency medical care (ЦСМП)  (categoryId = emergency_care)
+-- 4) Център за спешна медицинска помощ (ЦСМП)  (categoryId = emergency_care)
 INSERT INTO `Institution` (`id`,`categoryId`,`name`,`email`,`active`,`createdAt`,`updatedAt`) VALUES
   (UUID(),'emergency_care','ЦСМП – Сливен','csmpsliven@abv.bg',1,NOW(),NOW()),
   (UUID(),'emergency_care','Филиал за спешна медицинска помощ – Котел','csmpsliven@abv.bg',1,NOW(),NOW());  -- shared email with ЦСМП – Сливен
