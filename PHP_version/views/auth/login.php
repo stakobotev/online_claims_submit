@@ -41,4 +41,16 @@ use App\GoogleOAuth;
       <a href="<?= e(url('/auth/register')) ?>"><?= e(t('nav.register')) ?></a>
     </p>
   </div></div>
+
+  <div class="mt2" style="text-align:center">
+    <p class="small muted" style="line-height:1.55">Платформата е създадена по проект „Социална отчетност в здравеопазването за уязвими общности в малките населени места на област Сливен“ с подкрепата на Механизма за гражданска ангажираност и прозрачност по Швейцарско-българската програма за сътрудничество.</p>
+    <div class="lp-logo-row" style="grid-template-columns:repeat(2,1fr);max-width:420px;margin:1rem auto 0">
+      <div class="lp-partner-logo">
+        <img src="<?= e(url('/assets/img/logo_p2_0.png')) ?>" alt="Швейцарско-българска програма за сътрудничество">
+      </div>
+      <div class="lp-partner-logo">
+        <img src="<?= e(url('/assets/img/logo_p2_1.png')) ?>" alt="Swiss-Bulgarian Cooperation Programme">
+      </div>
+    </div>
+  </div>
 </div>

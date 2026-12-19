@@ -4,6 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
   <title><?= isset($title) ? e($title) . ' — ' : '' ?><?= e(t('app.name')) ?></title>
   <link rel="stylesheet" href="<?= e(url('/assets/css/app.css')) ?>">
 </head>
